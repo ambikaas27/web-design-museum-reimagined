@@ -6,11 +6,11 @@ This project reimagines the original interface with a clean and contemporary des
 
 ## Live Demo
 
-> Add your Netlify URL here
+https://web-design-museum-reimagined.netlify.app/
 
 ## GitHub Repository
 
-> Add your GitHub repository URL here
+https://github.com/ambikaas27/web-design-museum-reimagined
 
 ---
 
